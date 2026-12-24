@@ -1,0 +1,15 @@
+donanim=["Yazýcý","Klavye","iþlemci","sabit disk"]
+
+donanim.append("Bellek")
+yazýlým=["word","excel"]
+
+#donanim.extend(yazýlým)
+#donanim.insert(2,"tarayýcý")
+#donanim.remove("Klavye")
+#donanim.pop(3)
+#donanim.clear()
+#donanim.index("sabit disk")
+#say=donanim.count("Klavye")
+#donanim.sort()
+
+print(donanim)
